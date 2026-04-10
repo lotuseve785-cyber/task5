@@ -1,0 +1,346 @@
+/*media  query*/
+@media (max-width: 576px){
+   .sidebar {
+        display: none;
+    }
+/* start main*/
+main.main {
+     width: 
+   
+}
+
+    .card-info.one {
+        display: block;
+    }
+
+    .card-money.two {
+        display: block;
+    }
+
+    .card-lists.four {
+        width: 720px;
+        display: block;
+    }
+
+    .card-actives.three {
+        width: 720px;
+        display: block;
+    }
+
+    .card-row-three {
+        width: 100%;
+        display: block;
+    }
+
+    .table {
+        display: block;
+        width: 720px;
+        margin-block: 20px;
+        margin-inline: 20px;
+    }
+
+    table {
+        width: 690px;
+    }
+
+    
+}
+
+
+
+
+
+
+
+
+
+
+
+/* موبايل */
+@media (min-width:481px) and (max-width:767px) {
+    .sidebar {
+        display: none;
+    }
+    .online{
+        position: relative;
+        right: 50%;
+    }
+    .left-info{
+        display: flex;
+        justify-content: space-between;
+    }
+
+
+/* start main*/
+main.main {
+background-color:oklch(22.385% 0.12838 275.552);
+     width: 100%;
+    min-height: 100vh;
+}
+   
+    .card-info.one {
+        display: block;
+    }
+
+    .card-money.two {
+        display: block;
+    }
+
+    .card-lists.four {
+        width: 720px;
+        display: block;
+    }
+
+    .card-actives.three {
+        width: 720px;
+        display: block;
+    }
+
+    .card-row-three {
+        width: 100%;
+        display: block;
+    }
+
+    .table {
+        display: block;
+        width: 720px;
+        margin-block: 20px;
+        margin-inline: 20px;
+    }
+
+    table {
+        width: 690px;
+    }
+
+.three{
+    display: grid;
+    grid-template-areas: 
+    "view "
+     "view"
+    "view"
+     "up"
+    "up"
+    "up"
+     "end"
+    "end"
+    "end"
+
+   
+    
+    ;
+}
+
+.view{
+    grid-area: view;
+    width: 720px;
+ margin-inline: 20px;
+    margin-block: 20px;
+
+}
+
+.totel{
+    width: 680px;
+    margin-inline: 25px;
+}
+.fun,
+.money,
+.care,
+.home{
+    padding: 10px;
+       width: 670px;
+    
+}
+.up{
+    grid-area:up;
+    width: 720px;
+ margin-inline: 20px;
+    margin-block: 20px;
+}
+
+.up .weeks{
+    display: flex;
+    justify-content:space-around ;
+    align-items: center;
+    margin-top: 70px;
+
+}
+
+.end{
+    grid-area: end;
+    width: 720px;
+    max-height: 80vh;
+    margin-right: 20px;
+margin-top: 10px;
+}
+}
+
+ /* تابلت */
+@media (min-width: 768px) and (max-width:992px){
+#dashboard{
+    width: 100%;
+}
+.sidebar{
+    width: 5%;
+}
+.navbar .logo-text-info{
+    display: none;
+}
+.links .one{
+    display: none;
+}
+
+
+.links  li span i{
+  visibility: visible;
+}
+main.main{
+    width: 95%;
+}
+
+
+    .card-money.two {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 15px;
+    }
+
+    .card-row-three{
+        display: grid;
+        grid-template-areas:
+            "row3 row3 row3 row4n row4  row4"
+            "table table table table table table";
+        gap: 20px;
+    }
+
+    .card-actives.three{
+        grid-area: row3;
+        width: 100%;
+    }
+
+    .card-lists.four{
+        grid-area: row4;
+        width: 100%;
+    }
+
+    .table{
+          grid-area: table;
+        width: 100%;
+        max-width: 820px;
+        max-height: 100%;
+    }
+
+    table{
+        width: 100%;
+      
+    }
+    .three{
+        display: grid;
+        grid-template-areas: 
+        "view view view up up up"
+        "end end end cards cards cadrs"
+        
+        ;
+    }
+    .view{
+        grid-area: VIEW;
+    }
+    .up{
+        grid-area: up;
+    }
+    .end{
+        grid-area: end;
+    }
+    .cards-end{
+        grid-area: cards;
+    }
+}
+
+
+/* شاشات لابتوب */
+@media (min-width: 993px) and (max-width: 1200px){
+    body{
+           overflow-x: hidden;
+    }
+    .main{
+        height: 400vh;
+    }
+    .card-money.two {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 15px;
+    }
+
+    .card-row-three{
+        display: grid;
+        grid-template-areas:
+            "row3 row3 row3 row4n row4  row4"
+            "table table table table table table";
+        gap: 20px;
+    }
+
+    .card-actives.three{
+        grid-area: row3;
+        width: 100%;
+    }
+
+    .card-lists.four{
+        grid-area: row4;
+        width: 100%;
+    }
+
+    .table{
+          grid-area: table;
+        width: 100%;
+        max-width: 820px;
+        max-height: 100%;
+    }
+
+    table{
+        width: 100%;
+      
+    }
+    .three{
+        display: grid;
+        grid-template-areas: 
+        "view view view up up up"
+        "end end end cards cards cadrs"
+        
+        ;
+    }
+    .view{
+        grid-area: VIEW;
+    }
+    .up{
+        grid-area: up;
+    }
+    .end{
+        grid-area: end;
+    }
+    .cards-end{
+        grid-area: cards;
+    }
+
+
+
+
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
